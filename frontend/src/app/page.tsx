@@ -1,181 +1,208 @@
-import { HeaderDropdownSimpleOptimized } from '@/components/navigation/HeaderDropdownSimpleOptimized';
-import { SectionContainer } from '@/components/SectionContainer';
-import { Button } from '@/components/Button';
-import { Footer } from '@/components/Footer';
-import { CardLayout as Card, CardHeader, CardBody, CardFooter } from '@/components/Card';
-import { GridLayout } from '@/components/GridLayout';
+import Image from "next/image";
+import Link from "next/link";
+import { Metadata } from "next";
+import { SiteFrame } from "@/components/thalmax/SiteFrame";
+import { Hero, HeroActions } from "@/components/thalmax/Hero";
+import {
+  CountyBadges,
+  CtaBanner,
+  SectionHeader,
+} from "@/components/thalmax/Primitives";
+import { BadgeIcon, CheckIcon, ShieldIcon } from "@/components/thalmax/icons";
+
+export const metadata: Metadata = {
+  title: "Florida-Licensed Nursing Staffing — Treasure Coast",
+  description:
+    "AHCA-licensed nurse registry serving Palm Beach, St. Lucie, Martin, Indian River and Okeechobee counties. Credentialed RNs, LPNs, CNAs and HHAs for facilities and homecare.",
+};
+
+const proofCards = [
+  {
+    icon: "A",
+    title: "AHCA Licensed",
+    body: "Operating under Florida Statute 400.506 with full regulatory compliance and survey-ready documentation.",
+  },
+  {
+    icon: "5",
+    title: "5-County Coverage",
+    body: "Local service across Palm Beach, St. Lucie, Martin, Indian River, and Okeechobee counties.",
+  },
+  {
+    icon: "✓",
+    title: "Verified Contractors",
+    body: "Every nurse passes Level 2 background screening and active license verification before referral.",
+  },
+];
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-linear-to-br from-base-100 to-base-200">
-      {/* Navigation Header */}
-      <HeaderDropdownSimpleOptimized 
-        variant="logo-left-menu-center" 
-        brand="Agard Base" 
-        bgClass="bg-base-100 border-b border-base-300"
-      />
-
-      {/* Hero Section */}
-      <SectionContainer
-        width="full"
-        padding="large"
-        bgColor="neutral"
-        className="bg-linear-to-b from-[#F0F3F5] to-[#D5DEE8] to-50% dark:from-blue-950 dark:to-indigo-900"
+    <SiteFrame>
+      <Hero
+        alt="Treasure Coast Florida at sunrise"
+        description="Connecting credentialed RNs, LPNs, and CNAs with healthcare facilities and families across Palm Beach, St. Lucie, Martin, Indian River, and Okeechobee counties."
+        eyebrow="AHCA Licensed · Treasure Coast"
+        image="/images/thalmax/hero-home.png"
+        title="Florida's Trusted Nurse Registry"
       >
-        <div className="text-center mx-auto max-w-4xl">
-          <h1 className="mb-6">
-            Welcome to Agard Base
-          </h1>
-          <p className="subheading">
-            A comprehensive design system and component library for modern web applications
-          </p>
-          <p className="text-lg text-slate-600 dark:text-slate-400 mb-12 max-w-2xl mx-auto">
-            Built with Next.js, TypeScript, and Tailwind CSS. Featuring a carefully crafted typography system, 
-            responsive layouts, and beautiful components ready for production use.
-          </p>
-          
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button variant="primary" size="lg">
-              View Previews
-            </Button>
-            <Button variant="primary" style="outline" size="lg">
-              Get Started
-            </Button>
-          </div>
-        </div>
-      </SectionContainer>
+        <HeroActions
+          primaryHref="/request-staff"
+          primaryLabel="Request Staff →"
+          secondaryHref="/apply"
+          secondaryLabel="Apply as a Nurse →"
+        />
+      </Hero>
 
-      {/* Features Section */}
-      <SectionContainer
-        width="large"
-        padding="medium"
-        bgColor="neutral"
-      >
-        <div className="mx-auto max-w-7xl">
-          <h2 className="mb-8 text-center">
-            What's Included
-          </h2>
-          <p className="font-cormorant text-xl text-slate-600 dark:text-slate-300 mb-12 text-center">
-            Everything you need to build beautiful, responsive web applications
-          </p>
-          
-          <GridLayout columns={3} gap={8}>
-            {/* Typography System */}
-            <Card width="md" hover>
-              <CardHeader>
-                <h3 className="text-lg font-semibold">Typography System</h3>
-              </CardHeader>
-              <CardBody>
-                <p className="text-base-content/70">
-                  Carefully crafted font combinations with Montserrat for headings, Cormorant for subheadings, 
-                  and Mulish for body text. Perfect hierarchy and readability.
-                </p>
-              </CardBody>
-              <CardFooter>
-                <Button size="sm" variant="primary">Learn More</Button>
-              </CardFooter>
-            </Card>
-
-            {/* Component Library */}
-            <Card width="md" hover>
-              <CardHeader>
-                <h3 className="text-lg font-semibold">Component Library</h3>
-              </CardHeader>
-              <CardBody>
-                <p className="text-base-content/70">
-                  Comprehensive set of reusable components including buttons, cards, layouts, and navigation. 
-                  All built with accessibility and responsiveness in mind.
-                </p>
-              </CardBody>
-                             <CardFooter>
-                 <Button size="sm" variant="primary">View Previews</Button>
-               </CardFooter>
-            </Card>
-
-            {/* Layout System */}
-            <Card width="md" hover>
-              <CardHeader>
-                <h3 className="text-lg font-semibold">Layout System</h3>
-              </CardHeader>
-              <CardBody>
-                <p className="text-base-content/70">
-                  Flexible layout components for grids, sidebars, lists, and more. Easy to customize and 
-                  perfect for any content structure.
-                </p>
-              </CardBody>
-              <CardFooter>
-                <Button size="sm" variant="primary">Explore Layouts</Button>
-              </CardFooter>
-            </Card>
-          </GridLayout>
-        </div>
-      </SectionContainer>
-
-      {/* Quick Preview Section */}
-      <SectionContainer
-        width="large"
-        padding="medium"
-        bgColor="neutral"
-      >
-        <div className="mx-auto max-w-7xl">
-          <h2 className="mb-8 text-center">
-            Quick Preview
-          </h2>
-          <p className="font-cormorant text-xl text-slate-600 dark:text-slate-300 mb-12 text-center">
-            See our components in action with interactive examples
-          </p>
-          
-          <div className="text-center">
-            <p className="text-lg text-slate-600 dark:text-slate-400 mb-8">
-              Our comprehensive preview page showcases all components, layouts, and design patterns 
-              available in the Agard Base design system.
+      <section className="section">
+        <div className="container">
+          <div className="split-heading">
+            <div>
+              <p className="eyebrow">Two Clear Paths</p>
+              <h2 className="section-title">
+                Built for facilities and nursing professionals.
+              </h2>
+            </div>
+            <p className="lead">
+              Thalmax keeps the registry model clear: verified contractor
+              referrals, administrative compliance, and full clinical autonomy
+              for licensed professionals.
             </p>
-                         <Button variant="primary" size="lg">
-               View Previews
-             </Button>
+          </div>
+          <div className="dual-path-grid">
+            <article className="path-card facility">
+              <div className="path-icon">
+                <ShieldIcon />
+              </div>
+              <h3>For Healthcare Facilities</h3>
+              <p>
+                Access pre-screened, AHCA-compliant nurses on your schedule.
+                Serving SNFs, ALFs, hospice, hospitals, and homecare
+                organizations.
+              </p>
+              <Link href="/request-staff">Request Staff →</Link>
+            </article>
+            <article className="path-card nurse">
+              <div className="path-icon">
+                <BadgeIcon />
+              </div>
+              <h3>For Nursing Professionals</h3>
+              <p>
+                Work on your terms. Flexible scheduling, fast pay, and a local
+                registry that values your license and your independence.
+              </p>
+              <Link href="/apply">Apply Now →</Link>
+            </article>
           </div>
         </div>
-      </SectionContainer>
+      </section>
 
-      {/* Technology Stack */}
-      <SectionContainer
-        width="large"
-        padding="medium"
-        bgColor="neutral"
-      >
-        <div className="mx-auto max-w-7xl">
-          <h2 className="mb-8 text-center">
-            Built With Modern Technologies
-          </h2>
-          <p className="font-cormorant text-xl text-slate-600 dark:text-slate-300 mb-12 text-center">
-            Leveraging the best tools for modern web development
-          </p>
-          
-          <GridLayout columns={4} gap={6}>
-            <div className="text-center p-6 bg-primary/10 rounded-lg">
-              <h4 className="font-semibold mb-2">Next.js</h4>
-              <p className="text-sm text-base-content/70">React framework for production</p>
-            </div>
-            <div className="text-center p-6 bg-secondary/10 rounded-lg">
-              <h4 className="font-semibold mb-2">TypeScript</h4>
-              <p className="text-sm text-base-content/70">Type-safe JavaScript</p>
-            </div>
-            <div className="text-center p-6 bg-accent/10 rounded-lg">
-              <h4 className="font-semibold mb-2">Tailwind CSS</h4>
-              <p className="text-sm text-base-content/70">Utility-first CSS framework</p>
-            </div>
-            <div className="text-center p-6 bg-success/10 rounded-lg">
-              <h4 className="font-semibold mb-2">DaisyUI</h4>
-              <p className="text-sm text-base-content/70">Component library for Tailwind</p>
-            </div>
-          </GridLayout>
+      <section className="section proof-section">
+        <div className="proof-bg">
+          <Image alt="" fill src="/images/thalmax/features-bg.png" />
         </div>
-      </SectionContainer>
-      
-      {/* Footer */}
-      <Footer />
-      
-    </main>
+        <div className="container proof-content">
+          <div className="split-heading">
+            <div>
+              <p className="eyebrow">Why Thalmax</p>
+              <h2 className="section-title">
+                The registry built for the Treasure Coast.
+              </h2>
+            </div>
+            <CountyBadges />
+          </div>
+          <div className="proof-grid">
+            {proofCards.map((card) => (
+              <article className="card proof-card" key={card.title}>
+                <div className="icon-box">{card.icon}</div>
+                <h3>{card.title}</h3>
+                <p>{card.body}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="split-heading">
+            <div>
+              <p className="eyebrow">Registry Model</p>
+              <h2 className="section-title">How the registry works.</h2>
+            </div>
+            <p className="lead">
+              Thalmax facilitates referrals only. Independent contractors
+              retain full clinical autonomy, and clients maintain the care
+              relationship.
+            </p>
+          </div>
+          <div className="process-grid">
+            {[
+              ["1", "Submit a staffing request", "Tell us the credential, county, shift, facility type, and urgency."],
+              ["2", "We match verified contractors", "We identify available professionals with complete files and active credentials."],
+              ["3", "Contractor provides services", "The independently licensed professional delivers services through the client relationship."],
+            ].map(([number, title, body]) => (
+              <article className="card process-card" key={title}>
+                <div className="process-number">{number}</div>
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </article>
+            ))}
+          </div>
+          <p className="legal-note">
+            Thalmax Nurse Registry facilitates referrals only. Independent
+            contractors retain full clinical autonomy.
+          </p>
+        </div>
+      </section>
+
+      <section className="section navy">
+        <div className="container service-strip">
+          <div>
+            <p className="eyebrow">Service Area</p>
+            <h2 className="section-title">
+              Serving 5 counties across the Treasure Coast.
+            </h2>
+            <p className="lead">
+              Based in Port St. Lucie. Available throughout Southeast Florida
+              for healthcare facilities, homecare organizations, and private
+              families.
+            </p>
+            <CountyBadges />
+          </div>
+          <div className="map-image">
+            <Image
+              alt="Treasure Coast service area map illustration"
+              fill
+              src="/images/thalmax/florida-map.png"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <SectionHeader
+            body="Launch placeholders designed as reusable testimonial cards once facility and nurse feedback is available."
+            eyebrow="Partner Confidence"
+            title="What our partners say."
+          />
+          <div className="testimonial-grid">
+            {[
+              ["Thalmax consistently delivers credentialed, professional nurses when we need them most.", "Director of Nursing", "St. Lucie"],
+              ["The process is clear, local, and fast. We know exactly who to call when coverage opens up.", "Facility Administrator", "Martin"],
+              ["A registry that speaks to nurses with respect. The independent contractor model is explained clearly.", "RN Contractor", "Palm Beach"],
+            ].map(([quote, name, county]) => (
+              <article className="card testimonial-card" key={name}>
+                <p>“{quote}”</p>
+                <strong>{name}</strong>
+                <span className="badge badge-yellow">{county}</span>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <CtaBanner />
+    </SiteFrame>
   );
 }
+

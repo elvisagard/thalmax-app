@@ -1,16 +1,13 @@
-import { Montserrat, Cormorant, Mulish } from "next/font/google";
+import { Inter, Playfair_Display } from "next/font/google";
 
-export const montserrat = Montserrat({
-  variable: "--font-montserrat",
+export const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
+  display: "swap",
 });
 
-export const cormorant = Cormorant({
-  variable: "--font-cormorant",
+export const playfair = Playfair_Display({
+  variable: "--font-playfair",
   subsets: ["latin"],
+  display: "swap",
 });
-
-export const mulish = Mulish({
-  variable: "--font-mulish",
-  subsets: ["latin"],
-}); 

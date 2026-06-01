@@ -1,0 +1,33 @@
+<svg
+  width="184"
+  height="170"
+  viewBox="0 0 184 170"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-labelledby="thalmax-mark-title thalmax-mark-desc"
+>
+  <title id="thalmax-mark-title">Thalmax shield mark</title>
+  <desc id="thalmax-mark-desc">A navy shield with a seafoam map pin and rounded care cross.</desc>
+  <g transform="translate(12 10)">
+    <path
+      d="M80 4C98.878 17.487 117.756 23.781 138.432 26.479V66.943C138.432 104.711 116.857 131.686 80 149.665C43.143 131.686 21.568 104.711 21.568 66.943V26.479C42.244 23.781 61.122 17.487 80 4Z"
+      fill="#EEF5F4"
+      stroke="#0C447C"
+      stroke-width="7.2"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M80 40C84.946 40 88.991 44.045 88.991 48.991V61.579H101.579C106.525 61.579 110.57 65.624 110.57 70.57C110.57 75.516 106.525 79.561 101.579 79.561H88.991V92.149C88.991 97.095 84.946 101.14 80 101.14C75.054 101.14 71.009 97.095 71.009 92.149V79.561H58.421C53.475 79.561 49.43 75.516 49.43 70.57C49.43 65.624 53.475 61.579 58.421 61.579H71.009V48.991C71.009 44.045 75.054 40 80 40Z"
+      fill="#1D9E75"
+    />
+    <path
+      d="M80 29.209C105.356 29.209 125.853 49.706 125.853 75.062C125.853 104.734 80 137.108 80 137.108C80 137.108 34.147 104.734 34.147 75.062C34.147 49.706 54.644 29.209 80 29.209Z"
+      stroke="#1D9E75"
+      stroke-width="6.294"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="80" cy="75.062" r="8.991" fill="#FFFFFF" stroke="#0C447C" stroke-width="5.395" />
+  </g>
+</svg>
